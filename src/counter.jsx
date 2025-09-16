@@ -7,7 +7,7 @@ export default function Counter() {
         setCount(newCount)
     }
     const counterStyle = {
-        border: "2px solid red"
+        border: "2px solid gold"
     }
     return(
         <div style={counterStyle} className="">  
